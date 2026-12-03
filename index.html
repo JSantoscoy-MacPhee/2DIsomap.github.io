@@ -1,10 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <title>Test</title>
+<html>
+    <!-- Comment
+    -->
+    <style>
+        body{
+            overflow-x: hidden;
+            background-image: url("./_imgs/pattern-patches-beige-2x.png");
+            background-repeat: repeat;
+            margin: 0;
+            font-family:"museo-sans", sans-serif;
+            color: white;
+            font-size: 1.5rem;
+            text-align: center;
+        }
+       .topbar{
+            background: #e60012;
+            padding: 5px 5%;
+            height: 20vh;
+       }
+       .myimg{
+        width: 80%;
+        float: left;
+        clip-path: circle();
+       }
+       .gameimg{
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        object-position: 70% 100%;
+        float: left;
+        clip-path: circle();
+       }
+       .render{
+        width: 50vh;
+        display: block;
+       }
+       h2{
+            font-size: 4rem;
+            flex-direction: row;
+            height: 70%;
+            font-family: "indivisible", sans-serif;
+            font-style: normal;
+            font-weight: 900;
+            line-height: 1.05;
+            padding-top: 20px;
+        }
+       .txtbox{
+            margin: auto;
+            width: 80%;
+            padding: 10px;
+            display: flex;
+            text-align: left;
+            justify-content: center;
+            background-color: rgb(251, 244, 244);         
+            border: solid 4px black;
+            position: relative;
+           /* padding-top: 0px; */
+            border-radius: 2em;
+            box-shadow: 2px 4px 2px black;
+            color: black;
+            align-items:center;
+        }
+
+@keyframes scrolling {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-130vw); }
+}
+        #empty{
+            padding: 20px;
+        }
+        #empty2{
+            padding: 90px;
+        }
+        .bgcolor{
+            margin-left: 50px;
+            margin-right: 50px;
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+        .center{
+            margin: 50px;
+            width: 80%;
+            padding: 10px;
+            display: flex;
+            text-align: left;
+            justify-content: center;
+        }
+    </style>
+    <title>2D Isometric Puzzle Game</title>
 </head>
 <body>
-  <h1>My First Heading</h1>
-  <p>My first paragraph.</p>
+    <div class="topbar">
+    </div>
+    <div id="empty"></div>
+    <div class="bgcolor" id="statement">
+        <div id="empty"></div>
+        <div class="txtbox" id="about">
+        <div>
+            <h1>About the Project</h1>
+            <p>Hello</p>
+        </div>
+        </div>
+        <div class="center">
+        <div>
+            <h1 style="color:wheat;">DEMO VIDEO</h1>
+            <p></p>
+    </div>
+    <div id="empty"></div>
+    </div>
+    <div id="empty2"></div>
+    <div id="empty2"></div>
+    <div style=" background: lightgray; padding: 5px 5%;height: 15vh;">
+    </div>
 </body>
 </html>
