@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
-    <!-- Comment
-    -->
+<head>
+    <meta charset="utf-8">
     <style>
         body{
             overflow-x: hidden;
@@ -48,47 +48,43 @@
             color: black;
             align-items:center;
         }
-        .marquee{
-            rotate: -20deg;
+        .marquee {
+            display: flex;
             overflow: hidden;
-            white-space: nowrap;
-            margin-left: -20%;
-            will-change: transform;
-            position: relative;
             width: 130%;
-            height: 50%;
-            transform-origin: 50% 50%;
-            top: 100px;
+            margin: 23vw 0 23vw -15%;
+            transform: rotate(-20deg);
         }
-        .marquee:before, .marquee:after {
-            position: absolute;
-            top: 0;
-            content: "";
+        .marquee_gallery {
+            display: flex;
+            flex: none;
+            animation: scrolling 36s linear infinite;
+        }
+        .marquee_gallery a {
+            display: block;
+            width: max(27vw, min(78vw, 420px));
+            aspect-ratio: 1.36;
+            margin-right: 12px;
+            overflow: hidden;
+        }
+        .marquee_gallery img {
+            display: block;
+            width: 100%;
             height: 100%;
-            width: 10rem;
-            z-index: 1;
-        }
-        .marquee:before{
-            left: 0;
-        }
-        .marquee:after{
-            right: 0;
-        } 
-        .marquee_gallery{
-            height: 100%;
-            display: inline-block;
-            left: 100%;
-            gap: calc(var(--base-space, 8px)* 2);
-            padding-right: calc(var(--base-space, 8px)* 2);
-        }
-        .imgblock{
-            display: inline-block;
-            width:  400px;
-            height: 400px;
             object-fit: cover;
-            object-position: 70% 100%;
-            animation: scrolling 10s linear infinite;
-            
+            object-position: center bottom;
+        }
+        .marquee:hover .marquee_gallery, .marquee:focus-within .marquee_gallery {
+            animation-play-state: paused;
+        }
+        @keyframes scrolling {
+            to { transform: translateX(-100%); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .marquee { width: 100%; margin: 48px auto; transform: none; }
+            .marquee_gallery { flex: auto; animation: none; flex-wrap: wrap; justify-content: center; gap: 12px; }
+            .marquee_gallery a { margin: 0; }
+            .marquee_gallery[aria-hidden] { display: none; }
         }
         a { text-decoration: none; border: none; display: inline-block; }
         .wrapper {
@@ -99,11 +95,6 @@
             align-items: center;
             min-height: 10vh;
         }
-
-@keyframes scrolling {
-  0%   { transform: translateX(0); }
-  100% { transform: translateX(-130vw); }
-}
         .max-w-content {
             margin-top:0px;
             margin-bottom:0px;
@@ -165,48 +156,23 @@
         <div id="empty"></div>
 
     </div>
-     <div id="empty2"></div>
-    <div class="marquee">
+    <section class="marquee" id="screenshots" aria-label="Dip gameplay and isomaker editor screenshots">
         <div class="marquee_gallery">
-            <a>
-                <img class="imgblock" src="./_imgs/shadowTest.jpg">
-            </a>
-            <a>
-                <img class="imgblock" src="./_imgs/shadowTest.jpg">
-            </a>
-            <a>
-                <img class="imgblock" src="./_imgs/shadowTest.jpg">
-            </a>
-            <a>
-                <img class="imgblock" src="./_imgs/shadowTest.jpg">
-            </a>
-            <a>
-                <img class="imgblock" src="./_imgs/shadowTest.jpg">
-            </a>
+            <a href="_imgs/the-crossing.png"><img src="_imgs/the-crossing.png" alt="Dip beside the first golden bridge in The Crossing"></a>
+            <a href="_imgs/the-three-groves.png"><img src="_imgs/the-three-groves.png" alt="Dip at a bud near the portal in The Three Groves"></a>
+            <a href="_imgs/garden-restored.png"><img src="_imgs/garden-restored.png" alt="Three flowers in bloom on the Garden Restored victory screen"></a>
+            <a href="_imgs/spring-editor.png"><img src="_imgs/spring-editor.png" alt="The Spring in the map editor with the tile palette and object list"></a>
+            <a href="_imgs/layer-editor.png"><img src="_imgs/layer-editor.png" alt="The editor highlighting supported cells on layer one above the terrain"></a>
         </div>
-        <div class="marquee_gallery">
-            <a>
-                <img class="imgblock" src="./_imgs/shadowTest.jpg">
-            </a>
-            <a>
-                <img class="imgblock" src="./_imgs/shadowTest.jpg">
-            </a>
-            <a>
-                <img class="imgblock" src="./_imgs/shadowTest.jpg">
-            </a>
-            <a>
-                <img class="imgblock" src="./_imgs/shadowTest.jpg">
-            </a>
-            <a>
-                <img class="imgblock" src="./_imgs/shadowTest.jpg">
-            </a>
+        <div class="marquee_gallery" aria-hidden="true">
+            <a href="_imgs/the-crossing.png" tabindex="-1"><img src="_imgs/the-crossing.png" alt="Dip beside the first golden bridge in The Crossing"></a>
+            <a href="_imgs/the-three-groves.png" tabindex="-1"><img src="_imgs/the-three-groves.png" alt="Dip at a bud near the portal in The Three Groves"></a>
+            <a href="_imgs/garden-restored.png" tabindex="-1"><img src="_imgs/garden-restored.png" alt="Three flowers in bloom on the Garden Restored victory screen"></a>
+            <a href="_imgs/spring-editor.png" tabindex="-1"><img src="_imgs/spring-editor.png" alt="The Spring in the map editor with the tile palette and object list"></a>
+            <a href="_imgs/layer-editor.png" tabindex="-1"><img src="_imgs/layer-editor.png" alt="The editor highlighting supported cells on layer one above the terrain"></a>
         </div>
-        </div>
-    </div>
-    <div id="empty"></div>
-    <div id="empty"></div>
-    <div id="empty"></div>
-    <section class="txtbox" id="architecture" style="flex-direction: column; max-width: 1100px; margin: 16vw auto 60px; text-align: center;">
+    </section>
+    <section class="txtbox" id="architecture" style="flex-direction: column; max-width: 1100px; margin: 0 auto 60px; text-align: center;">
         <a href="doxgenIsomap/html/index.html"><h1>isomaker documentation</h1></a>
         <h3>Engine Architecture</h3>
         <a href="_imgs/engine-architecture.png" style="width: 96%;">
@@ -225,29 +191,41 @@
                 <img class="render" src="./_imgs/Dip_idle.gif">
             </div>
             <div>
-                <h2 style="color: navy;">Post Mortem</h2>
+                <h2 id="postmortem" style="color: navy;">Post Mortem</h2>
                 <p style="margin-left: 100px; margin-right: 100px; color: black; font-weight: bold;">
-                    In the end, the editor came out rather(ADD MORE)... We were inspired by the design language of game engines
-                    like Unity and level-building engines like Mario Maker and Megaman Maker. The idea of this project
-                    was to make a modular and very versitile editor which gave a lot of control to the users in terms of being
-                    able to create all sorts of isometric games using this editor. (add more ...)
-
+                    Working together on this project was definitely a challenge for us. At the start, we each had a
+                    different vision of how the engine should be structured, and it took us a while to get on the same
+                    page. We took a lot of inspiration from Unity, Super Mario Maker and Mega Man Maker. We wanted
+                    isomaker to be modular enough that people could build all sorts of isometric games, and our own idea
+                    was to use object scripting to make simple puzzles. Getting the tilemap component to interact with
+                    game objects was a big challenge. Another thing we spent a long time on was serialization, since every
+                    time we added a component, we had to figure out how to save its properties in the editor and load them
+                    in the game. Overall, we were actually quite surprised by how Dip turned out (even though we did sort
+                    of spam objects to make the maps look better), and we’re really happy that we could use an engine we
+                    built from scratch to make a real game.
                 </p>
                 <p style="margin-left: 100px; margin-right: 100px; color: black; font-weight: bold;">
-                    If we had more time I think we should have spent more time working on ...(ADD MORE) . It would have also been nice to add a sound system and queue for users to attatch sound effects or triggers to
-                    tiles and when stepped on they could play a noise. As well as allowing the player to add their own music files as
-                    background music for their games. Another area of improvement could be ...(add more)
-
+                    There’s definitely still a lot of room for improvement. For example, we spent quite a bit of time
+                    making it possible to build maps with multiple layers, but Dip still can’t walk from one layer to
+                    another. We also can’t attach scripts directly to individual tiles. So for Dip to collect water from a
+                    blue tile, we actually had to put a separate object on top of it and attach the script to that object.
+                    Another thing is that Play in the editor runs whichever scene we have selected. To play through the
+                    whole game, we had to connect the scenes ourselves using portals and start from the first one.
                 </p>
                 <p style="margin-left: 100px; margin-right: 100px; color: black; font-weight: bold;">
-                    Lastly, while its pretty robust, it could (add more). Building the isomaker editor was challenging
-                    because (...)
+                    If we had another eight weeks, we’d probably spend the first three working on movement between layers
+                    and scripting individual tiles. It would be fun to have Dip walk up a set of stairs or step on a tile
+                    that disappears right after Dip walks off it. We’d spend the next two weeks adding a way to run the
+                    whole game from the editor and letting users select and drag objects around on the map. Considering
+                    how many trees and flowers we ended up placing, we would’ve really appreciated that one. We’d spend
+                    the last three weeks on a sound system. We’d like users to be able to queue up sound effects when the
+                    player steps on certain tiles (a splash when Dip collects water, for example) and bring in their own
+                    music to play in the background.
                 </p>
             </div>
             <div id="empty"></div>
         </div>
-        <div id="empty2"></div>
-    </div>
+    <div id="empty2"></div>
     <div id="empty2"></div>
     <div style=" background: lightgray; padding: 5px 5%;height: 15vh;">
     </div>
