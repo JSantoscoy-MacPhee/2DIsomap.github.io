@@ -1,0 +1,69 @@
+\chapter{Isometric scene runtime }
+\hypertarget{md__r_e_a_d_m_e}{}\label{md__r_e_a_d_m_e}\index{Isometric scene runtime@{Isometric scene runtime}}
+\label{md__r_e_a_d_m_e_autotoc_md0}%
+\Hypertarget{md__r_e_a_d_m_e_autotoc_md0}%
+
+
+Loads a JSON scene containing objects, a tilemap and a player. Click a visible tile to select it and follow a four-\/direction BFS route if reachable. Only height-\/1 walkable tiles permit movement for now; clicks during movement are ignored. Tab toggles cutaway to reveal tiles behind columns without changing their heights or walkability.\hypertarget{md__r_e_a_d_m_e_autotoc_md1}{}\doxysection{\texorpdfstring{Requirements}{Requirements}}\label{md__r_e_a_d_m_e_autotoc_md1}
+Install DMD/\+\+DUB, GTK3 and SDL3. DUB downloads D bindings, {\bfseries{not}} the native libraries. GTK3 is required even when launching only the game.
+
+Tested locally: Ubuntu 24.\+04 on WSL2, DMD 2.\+113.\+0, SDL 3.\+4.\+16. Images use BMP; SDL\+\_\+image is not required. Windows/\+mac\+OS instructions need teammate verification.\hypertarget{md__r_e_a_d_m_e_autotoc_md2}{}\doxysection{\texorpdfstring{Run}{Run}}\label{md__r_e_a_d_m_e_autotoc_md2}
+Run commands from {\ttfamily PSET/\+01\+\_\+alpha\+\_\+deliverable/\+project}:
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{dub\ run\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \#\ Editor;\ press\ Play\ to\ launch\ the\ game}
+\DoxyCodeLine{dub\ run\ -\/-\/\ -\/-\/game-\/window\ -\/-\/scene\ scenes/scene-\/map-\/preview.json}
+
+\end{DoxyCode}
+
+
+Play exports the selected scene and its maps into a temporary directory, then loads that scene in the game. Isomap exports include a player with an automatic walkable starting cell. Restart Play to include further editor changes. Runtime startup requires {\ttfamily -\/-\/scene}; the old {\ttfamily -\/-\/map} route has been removed.
+
+Use {\ttfamily dub run} on Linux; {\ttfamily run.\+sh} assumes mac\+OS/\+\+Homebrew.\hypertarget{md__r_e_a_d_m_e_autotoc_md3}{}\doxysection{\texorpdfstring{Windows}{Windows}}\label{md__r_e_a_d_m_e_autotoc_md3}
+Install DMD/\+\+DUB and \href{https://www.msys2.org/}{\texttt{MSYS2}} at {\ttfamily C:\textbackslash{}msys64}. In MSYS2, update and install GTK3:
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{pacman\ -\/Syu}
+\DoxyCodeLine{pacman\ -\/S\ mingw-\/w64-\/ucrt-\/x86\_64-\/gtk3}
+
+\end{DoxyCode}
+
+
+Install matching-\/architecture \href{https://github.com/libsdl-org/SDL/releases}{\texttt{SDL3}} runtime. Make {\ttfamily SDL3.\+dll} and its required runtime dependencies available beside the executable or on {\ttfamily PATH}. SDL2 libraries are not substitutes.
+
+From the project directory in Power\+Shell:
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{.\(\backslash\)run.ps1}
+\DoxyCodeLine{.\(\backslash\)run.ps1\ -\/-\/\ -\/-\/game-\/window\ -\/-\/scene\ scenes/scene-\/map-\/preview.json}
+
+\end{DoxyCode}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md4}{}\doxysection{\texorpdfstring{mac\+OS}{mac\+OS}}\label{md__r_e_a_d_m_e_autotoc_md4}
+Install DMD/\+\+DUB, then install the native libraries with Homebrew:
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{brew\ install\ gtk+3\ sdl3}
+\DoxyCodeLine{./run.sh}
+\DoxyCodeLine{./run.sh\ -\/-\/\ -\/-\/game-\/window\ -\/-\/scene\ scenes/scene-\/map-\/preview.json}
+
+\end{DoxyCode}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md5}{}\doxysection{\texorpdfstring{Scene data and assets}{Scene data and assets}}\label{md__r_e_a_d_m_e_autotoc_md5}
+Use {\ttfamily scenes/\+scene-\/map-\/preview.\+json} as the scene example:
+
+
+\begin{DoxyItemize}
+\item {\ttfamily TILEMAP.\+map\+Path} points to a layered map JSON file
+\item A child object with {\ttfamily PLAYER} stores {\ttfamily col}, {\ttfamily row}, {\ttfamily speed}, {\ttfamily texture\+Path}, {\ttfamily width} and {\ttfamily height}
+\item {\ttfamily PLAYER.\+auto\+Spawn: true} chooses the first walkable cell instead of using {\ttfamily col} and {\ttfamily row}
+\item Currently one tilemap and one controllable player are supported per scene
+\end{DoxyItemize}
+
+Maps use {\ttfamily format\+Version: 2}, dimensions {\ttfamily map\+Width} and {\ttfamily map\+Height} (1–64), {\ttfamily tile\+Types} with BMP paths and walkability, and {\ttfamily layers} with row-\/by-\/row tile IDs. Index each layer with {\ttfamily row \texorpdfstring{$\ast$}{*} map\+Width + col}; ID 0 means empty. There can be 1–16 layers, and upper blocks require support below. {\ttfamily grid\+Origin} preserves editor coordinates. Player spawning belongs to the scene, not the map file.
+
+Asset and map paths are relative to the project directory.
+
+Assets: \href{https://kenney-assets.itch.io/isometric-blocks}{\texttt{Kenney Isometric Blocks}}, CC0. License: {\ttfamily assets/\+kenney\+\_\+isometric\+Blocks/\+\+License.\+txt}. 
