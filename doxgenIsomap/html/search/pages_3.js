@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['macos_0',['macOS',['../md__r_e_a_d_m_e.html#autotoc_md4',1,'']]]
+  ['isomap_20developer_20guide_0',['2D Isomap developer guide',['../index.html',1,'']]]
 ];

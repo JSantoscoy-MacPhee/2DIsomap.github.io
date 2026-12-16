@@ -1,107 +1,171 @@
 var annotated_dup =
 [
-    [ "collectiblescript", null, [
-      [ "CollectibleScript", "classcollectiblescript_1_1_collectible_script.html", null ]
+    [ "bridgebud", "namespacebridgebud.html", [
+      [ "BridgeBud", "classbridgebud_1_1BridgeBud.html", "classbridgebud_1_1BridgeBud" ]
     ] ],
-    [ "collectwaterscript", null, [
-      [ "CollectWaterScript", "classcollectwaterscript_1_1_collect_water_script.html", null ]
-    ] ],
-    [ "components", null, [
-      [ "component", null, [
-        [ "Component", "classcomponents_1_1component_1_1_component.html", null ]
+    [ "components", "namespacecomponents.html", [
+      [ "animated_texture_component", "namespacecomponents_1_1animated__texture__component.html", [
+        [ "AnimatedTextureComponent", "classcomponents_1_1animated__texture__component_1_1AnimatedTextureComponent.html", "classcomponents_1_1animated__texture__component_1_1AnimatedTextureComponent" ]
       ] ],
-      [ "local_variables_component", null, [
-        [ "LocalVariablesComponent", "classcomponents_1_1local__variables__component_1_1_local_variables_component.html", null ]
+      [ "collision_component", "namespacecomponents_1_1collision__component.html", [
+        [ "CollisionComponent", "classcomponents_1_1collision__component_1_1CollisionComponent.html", "classcomponents_1_1collision__component_1_1CollisionComponent" ]
       ] ],
-      [ "physics_component", null, [
-        [ "PhysicsComponent", "classcomponents_1_1physics__component_1_1_physics_component.html", null ]
+      [ "component", "namespacecomponents_1_1component.html", [
+        [ "Component", "classcomponents_1_1component_1_1Component.html", "classcomponents_1_1component_1_1Component" ]
       ] ],
-      [ "rect_component", null, [
-        [ "RectComponent", "classcomponents_1_1rect__component_1_1_rect_component.html", null ]
+      [ "grid_position_component", "namespacecomponents_1_1grid__position__component.html", [
+        [ "GridPositionComponent", "classcomponents_1_1grid__position__component_1_1GridPositionComponent.html", "classcomponents_1_1grid__position__component_1_1GridPositionComponent" ]
       ] ],
-      [ "text_texture_component", null, [
-        [ "TextTextureComponent", "classcomponents_1_1text__texture__component_1_1_text_texture_component.html", null ]
+      [ "local_variables_component", "namespacecomponents_1_1local__variables__component.html", [
+        [ "LocalVariablesComponent", "classcomponents_1_1local__variables__component_1_1LocalVariablesComponent.html", "classcomponents_1_1local__variables__component_1_1LocalVariablesComponent" ]
       ] ],
-      [ "texture_component", null, [
-        [ "ColorWrapper", "classcomponents_1_1texture__component_1_1_color_wrapper.html", null ],
-        [ "TextureComponent", "classcomponents_1_1texture__component_1_1_texture_component.html", null ]
+      [ "physics_component", "namespacecomponents_1_1physics__component.html", [
+        [ "PhysicsComponent", "classcomponents_1_1physics__component_1_1PhysicsComponent.html", "classcomponents_1_1physics__component_1_1PhysicsComponent" ]
       ] ],
-      [ "tilemap_component", null, [
-        [ "TilemapComponent", "classcomponents_1_1tilemap__component_1_1_tilemap_component.html", null ]
+      [ "player_component", "namespacecomponents_1_1player__component.html", [
+        [ "PlayerComponent", "classcomponents_1_1player__component_1_1PlayerComponent.html", "classcomponents_1_1player__component_1_1PlayerComponent" ]
+      ] ],
+      [ "rect_component", "namespacecomponents_1_1rect__component.html", [
+        [ "RectComponent", "classcomponents_1_1rect__component_1_1RectComponent.html", "classcomponents_1_1rect__component_1_1RectComponent" ]
+      ] ],
+      [ "text_texture_component", "namespacecomponents_1_1text__texture__component.html", [
+        [ "TextTextureComponent", "classcomponents_1_1text__texture__component_1_1TextTextureComponent.html", "classcomponents_1_1text__texture__component_1_1TextTextureComponent" ]
+      ] ],
+      [ "texture_component", "namespacecomponents_1_1texture__component.html", [
+        [ "ColorWrapper", "classcomponents_1_1texture__component_1_1ColorWrapper.html", "classcomponents_1_1texture__component_1_1ColorWrapper" ],
+        [ "TextureComponent", "classcomponents_1_1texture__component_1_1TextureComponent.html", "classcomponents_1_1texture__component_1_1TextureComponent" ]
+      ] ],
+      [ "tilemap_component", "namespacecomponents_1_1tilemap__component.html", [
+        [ "TilemapComponent", "classcomponents_1_1tilemap__component_1_1TilemapComponent.html", "classcomponents_1_1tilemap__component_1_1TilemapComponent" ]
+      ] ],
+      [ "transform_component", "namespacecomponents_1_1transform__component.html", [
+        [ "TransformComponent", "classcomponents_1_1transform__component_1_1TransformComponent.html", "classcomponents_1_1transform__component_1_1TransformComponent" ]
       ] ]
     ] ],
-    [ "configs", null, [
-      [ "config", null, [
-        [ "Config", "classconfigs_1_1config_1_1_config.html", null ]
+    [ "configs", "namespaceconfigs.html", [
+      [ "config", "namespaceconfigs_1_1config.html", [
+        [ "Config", "classconfigs_1_1config_1_1Config.html", "classconfigs_1_1config_1_1Config" ]
       ] ]
     ] ],
-    [ "editor_grid_position_component", null, [
-      [ "EditorGridPositionComponent", "classeditor__grid__position__component_1_1_editor_grid_position_component.html", null ]
+    [ "editor_grid_position_component", "namespaceeditor__grid__position__component.html", [
+      [ "EditorGridPositionComponent", "classeditor__grid__position__component_1_1EditorGridPositionComponent.html", "classeditor__grid__position__component_1_1EditorGridPositionComponent" ]
     ] ],
-    [ "map_data", null, [
-      [ "GridPosition", "structmap__data_1_1_grid_position.html", null ],
-      [ "MapTileType", "structmap__data_1_1_map_tile_type.html", null ],
-      [ "MapBlock", "classmap__data_1_1_map_block.html", null ],
-      [ "MapData", "classmap__data_1_1_map_data.html", null ]
+    [ "flowergate", "namespaceflowergate.html", [
+      [ "FlowerGate", "classflowergate_1_1FlowerGate.html", "classflowergate_1_1FlowerGate" ]
     ] ],
-    [ "map_loader", null, [
-      [ "LoadedMap", "structmap__loader_1_1_loaded_map.html", null ],
-      [ "MapLoader", "classmap__loader_1_1_map_loader.html", null ]
+    [ "isomap_placement", "namespaceisomap__placement.html", [
+      [ "IsomapPlacement", "classisomap__placement_1_1IsomapPlacement.html", "classisomap__placement_1_1IsomapPlacement" ]
     ] ],
-    [ "map_runtime", null, [
-      [ "ViewItem", "structmap__runtime_1_1_view_item.html", null ],
-      [ "MapRuntime", "classmap__runtime_1_1_map_runtime.html", null ]
+    [ "map_data", "namespacemap__data.html", [
+      [ "GridPosition", "structmap__data_1_1GridPosition.html", "structmap__data_1_1GridPosition" ],
+      [ "MapBlock", "classmap__data_1_1MapBlock.html", "classmap__data_1_1MapBlock" ],
+      [ "MapData", "classmap__data_1_1MapData.html", "classmap__data_1_1MapData" ],
+      [ "MapTileType", "structmap__data_1_1MapTileType.html", "structmap__data_1_1MapTileType" ]
     ] ],
-    [ "objects", null, [
-      [ "gameobject", null, [
-        [ "GameObject", "classobjects_1_1gameobject_1_1_game_object.html", null ]
+    [ "map_loader", "namespacemap__loader.html", [
+      [ "LoadedMap", "structmap__loader_1_1LoadedMap.html", "structmap__loader_1_1LoadedMap" ],
+      [ "MapLoader", "classmap__loader_1_1MapLoader.html", "classmap__loader_1_1MapLoader" ]
+    ] ],
+    [ "map_runtime", "namespacemap__runtime.html", [
+      [ "MapRuntime", "classmap__runtime_1_1MapRuntime.html", "classmap__runtime_1_1MapRuntime" ],
+      [ "ViewItem", "structmap__runtime_1_1ViewItem.html", "structmap__runtime_1_1ViewItem" ]
+    ] ],
+    [ "objects", "namespaceobjects.html", [
+      [ "gameobject", "namespaceobjects_1_1gameobject.html", [
+        [ "GameObject", "classobjects_1_1gameobject_1_1GameObject.html", "classobjects_1_1gameobject_1_1GameObject" ]
       ] ],
-      [ "text_object", null, [
-        [ "Letter", "classobjects_1_1text__object_1_1_letter.html", null ],
-        [ "TextObject", "classobjects_1_1text__object_1_1_text_object.html", null ]
+      [ "text_object", "namespaceobjects_1_1text__object.html", [
+        [ "Font", "classobjects_1_1text__object_1_1Font.html", "classobjects_1_1text__object_1_1Font" ],
+        [ "FontChar", "classobjects_1_1text__object_1_1FontChar.html", "classobjects_1_1text__object_1_1FontChar" ],
+        [ "Letter", "classobjects_1_1text__object_1_1Letter.html", "classobjects_1_1text__object_1_1Letter" ],
+        [ "TextObject", "classobjects_1_1text__object_1_1TextObject.html", "classobjects_1_1text__object_1_1TextObject" ]
       ] ],
-      [ "world_object", null, [
-        [ "WorldObject", "classobjects_1_1world__object_1_1_world_object.html", null ]
+      [ "world_object", "namespaceobjects_1_1world__object.html", [
+        [ "WorldObject", "classobjects_1_1world__object_1_1WorldObject.html", null ]
       ] ]
     ] ],
-    [ "player_system", null, [
-      [ "PlayerSystem", "classplayer__system_1_1_player_system.html", null ]
+    [ "player_system", "namespaceplayer__system.html", [
+      [ "PlayerSystem", "classplayer__system_1_1PlayerSystem.html", "classplayer__system_1_1PlayerSystem" ]
     ] ],
-    [ "scene_document", null, [
-      [ "SceneObjectData", "structscene__document_1_1_scene_object_data.html", null ],
-      [ "SceneDocument", "classscene__document_1_1_scene_document.html", null ]
+    [ "scene_document", "namespacescene__document.html", [
+      [ "SceneDocument", "classscene__document_1_1SceneDocument.html", "classscene__document_1_1SceneDocument" ],
+      [ "SceneObjectData", "structscene__document_1_1SceneObjectData.html", "structscene__document_1_1SceneObjectData" ]
     ] ],
-    [ "scene_loader", null, [
-      [ "SceneLoader", "classscene__loader_1_1_scene_loader.html", null ]
+    [ "scene_loader", "namespacescene__loader.html", [
+      [ "SceneLoader", "classscene__loader_1_1SceneLoader.html", "classscene__loader_1_1SceneLoader" ]
     ] ],
-    [ "sceneexitscript", null, [
-      [ "SceneExitScript", "classsceneexitscript_1_1_scene_exit_script.html", null ]
+    [ "sceneexitscript", "namespacesceneexitscript.html", [
+      [ "SceneExitScript", "classsceneexitscript_1_1SceneExitScript.html", "classsceneexitscript_1_1SceneExitScript" ]
     ] ],
-    [ "scripts", null, [
-      [ "script_registry", null, [
-        [ "ScriptRegistry", "classscripts_1_1script__registry_1_1_script_registry.html", null ]
+    [ "scripts", "namespacescripts.html", [
+      [ "script", "namespacescripts_1_1script.html", [
+        [ "Script", "classscripts_1_1script_1_1Script.html", "classscripts_1_1script_1_1Script" ]
+      ] ],
+      [ "script_registry", "namespacescripts_1_1script__registry.html", [
+        [ "ScriptRegistry", "classscripts_1_1script__registry_1_1ScriptRegistry.html", "classscripts_1_1script__registry_1_1ScriptRegistry" ]
       ] ]
     ] ],
-    [ "tilemap_system", null, [
-      [ "TilemapSystem", "classtilemap__system_1_1_tilemap_system.html", null ]
+    [ "tilemap_system", "namespacetilemap__system.html", [
+      [ "TilemapSystem", "classtilemap__system_1_1TilemapSystem.html", "classtilemap__system_1_1TilemapSystem" ]
     ] ],
-    [ "ColorWrapper", "class_color_wrapper.html", null ],
-    [ "EditorApplication", "class_editor_application.html", null ],
-    [ "EditorComponent", "class_editor_component.html", null ],
-    [ "EditorEvent", "class_editor_event.html", null ],
-    [ "EditorTextureComponent", "class_editor_texture_component.html", null ],
-    [ "EditorVariablesComponent", "class_editor_variables_component.html", null ],
-    [ "EditorWindow", "class_editor_window.html", null ],
-    [ "Event", "class_event.html", null ],
-    [ "EventManager", "class_event_manager.html", null ],
-    [ "GameWindow", "class_game_window.html", null ],
-    [ "IsomapEditorPane", "class_isomap_editor_pane.html", null ],
-    [ "PlayerScript", "class_player_script.html", null ],
-    [ "ResourceManager", "class_resource_manager.html", null ],
-    [ "Scene", "class_scene.html", null ],
-    [ "SceneObject", "class_scene_object.html", null ],
-    [ "SDLInitializer", "class_s_d_l_initializer.html", "class_s_d_l_initializer" ],
-    [ "Serializer", "class_serializer.html", null ],
-    [ "TerminalPane", "class_terminal_pane.html", null ],
-    [ "Tile", "class_tile.html", null ]
+    [ "vec2", "namespacevec2.html", [
+      [ "Vec2", "classvec2_1_1Vec2.html", "classvec2_1_1Vec2" ]
+    ] ],
+    [ "vec3", "namespacevec3.html", [
+      [ "Vec3", "classvec3_1_1Vec3.html", "classvec3_1_1Vec3" ]
+    ] ],
+    [ "waterbud", "namespacewaterbud.html", [
+      [ "WaterBud", "classwaterbud_1_1WaterBud.html", "classwaterbud_1_1WaterBud" ]
+    ] ],
+    [ "watercarrier", "namespacewatercarrier.html", [
+      [ "WaterCarrier", "classwatercarrier_1_1WaterCarrier.html", "classwatercarrier_1_1WaterCarrier" ]
+    ] ],
+    [ "watersource", "namespacewatersource.html", [
+      [ "WaterSource", "classwatersource_1_1WaterSource.html", "classwatersource_1_1WaterSource" ]
+    ] ],
+    [ "Camera", "classCamera.html", "classCamera" ],
+    [ "CameraMoveEvent", "classCameraMoveEvent.html", "classCameraMoveEvent" ],
+    [ "ChildPromise", "classChildPromise.html", "classChildPromise" ],
+    [ "ColorWrapper", "classColorWrapper.html", "classColorWrapper" ],
+    [ "EditorApplication", "classEditorApplication.html", "classEditorApplication" ],
+    [ "EditorComponent", "classEditorComponent.html", "classEditorComponent" ],
+    [ "EditorEvent", "classEditorEvent.html", null ],
+    [ "EditorEventManager", "classEditorEventManager.html", "classEditorEventManager" ],
+    [ "EditorState", "classEditorState.html", "classEditorState" ],
+    [ "EditorTextureComponent", "classEditorTextureComponent.html", "classEditorTextureComponent" ],
+    [ "EditorTransformComponent", "classEditorTransformComponent.html", "classEditorTransformComponent" ],
+    [ "EditorVariablesComponent", "classEditorVariablesComponent.html", "classEditorVariablesComponent" ],
+    [ "EditorView", "classEditorView.html", "classEditorView" ],
+    [ "EditorWindow", "classEditorWindow.html", "classEditorWindow" ],
+    [ "Event", "classEvent.html", null ],
+    [ "EventManager", "classEventManager.html", "classEventManager" ],
+    [ "ExplorerObject", "classExplorerObject.html", "classExplorerObject" ],
+    [ "ExplorerPane", "classExplorerPane.html", "classExplorerPane" ],
+    [ "ExplorerTree", "classExplorerTree.html", "classExplorerTree" ],
+    [ "GameApplication", "classGameApplication.html", "classGameApplication" ],
+    [ "GameViewport", "classGameViewport.html", "classGameViewport" ],
+    [ "GameWindow", "classGameWindow.html", "classGameWindow" ],
+    [ "Header", "classHeader.html", "classHeader" ],
+    [ "HeaderBox", "classHeaderBox.html", "classHeaderBox" ],
+    [ "InputSystem", "classInputSystem.html", "classInputSystem" ],
+    [ "IsomapEditorPane", "classIsomapEditorPane.html", "classIsomapEditorPane" ],
+    [ "Mat3", "classMat3.html", "classMat3" ],
+    [ "MouseClickEvent", "classMouseClickEvent.html", "classMouseClickEvent" ],
+    [ "MouseMoveEvent", "classMouseMoveEvent.html", "classMouseMoveEvent" ],
+    [ "ObjectDeselectEvent", "classObjectDeselectEvent.html", "classObjectDeselectEvent" ],
+    [ "ObjectSelectEvent", "classObjectSelectEvent.html", "classObjectSelectEvent" ],
+    [ "PropertiesPane", "classPropertiesPane.html", "classPropertiesPane" ],
+    [ "ResourceManager", "classResourceManager.html", "classResourceManager" ],
+    [ "RootObject", "classRootObject.html", "classRootObject" ],
+    [ "Scene", "classScene.html", "classScene" ],
+    [ "SceneManager", "classSceneManager.html", "classSceneManager" ],
+    [ "SceneObject", "classSceneObject.html", "classSceneObject" ],
+    [ "SceneSystem", "classSceneSystem.html", "classSceneSystem" ],
+    [ "SceneTree", "classSceneTree.html", "classSceneTree" ],
+    [ "SDLInitializer", "classSDLInitializer.html", "classSDLInitializer" ],
+    [ "Serializer", "classSerializer.html", "classSerializer" ],
+    [ "Sound", "classSound.html", "classSound" ],
+    [ "TabularPane", "classTabularPane.html", "classTabularPane" ],
+    [ "TerminalPane", "classTerminalPane.html", "classTerminalPane" ],
+    [ "Tile", "classTile.html", "classTile" ]
 ];

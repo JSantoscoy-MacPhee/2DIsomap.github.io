@@ -24,21 +24,36 @@
 */
 var NAVTREE =
 [
-  [ "2D Isometric Game Engine", "index.html", [
-    [ "Isometric scene runtime", "md__r_e_a_d_m_e.html", [
-      [ "Requirements", "md__r_e_a_d_m_e.html#autotoc_md1", null ],
-      [ "Run", "md__r_e_a_d_m_e.html#autotoc_md2", null ],
-      [ "Windows", "md__r_e_a_d_m_e.html#autotoc_md3", null ],
-      [ "macOS", "md__r_e_a_d_m_e.html#autotoc_md4", null ],
-      [ "Scene data and assets", "md__r_e_a_d_m_e.html#autotoc_md5", null ]
+  [ "2D Isomap", "index.html", [
+    [ "2D Isomap developer guide", "index.html", "index" ],
+    [ "Namespaces", "namespaces.html", [
+      [ "Namespace List", "namespaces.html", "namespaces_dup" ],
+      [ "Namespace Members", "namespacemembers.html", [
+        [ "All", "namespacemembers.html", null ],
+        [ "Functions", "namespacemembers_func.html", null ],
+        [ "Variables", "namespacemembers_vars.html", null ],
+        [ "Enumerations", "namespacemembers_enum.html", null ],
+        [ "Enumerator", "namespacemembers_eval.html", null ]
+      ] ]
     ] ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
       [ "Class Index", "classes.html", null ],
       [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
       [ "Class Members", "functions.html", [
-        [ "All", "functions.html", null ],
-        [ "Functions", "functions_func.html", null ]
+        [ "All", "functions.html", "functions_dup" ],
+        [ "Functions", "functions_func.html", "functions_func" ],
+        [ "Variables", "functions_vars.html", "functions_vars" ]
+      ] ]
+    ] ],
+    [ "Files", "files.html", [
+      [ "File List", "files.html", "files_dup" ],
+      [ "File Members", "globals.html", [
+        [ "All", "globals.html", null ],
+        [ "Functions", "globals_func.html", null ],
+        [ "Variables", "globals_vars.html", null ],
+        [ "Enumerations", "globals_enum.html", null ],
+        [ "Enumerator", "globals_eval.html", null ]
       ] ]
     ] ]
   ] ]
@@ -46,9 +61,14 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"annotated.html"
+"animated__texture__component_8d.html",
+"classGameViewport.html#a94665478eb0ef76ce3d5fab6c769a8c6",
+"classcomponents_1_1animated__texture__component_1_1AnimatedTextureComponent.html#a4d20e7f2b1a4a794246e9a95e0c14b41",
+"classconfigs_1_1config_1_1Config.html#a0a50a95e98549411b14b2e1d02a0b0ba",
+"classobjects_1_1gameobject_1_1GameObject.html#aa1de563e35176ed8bb95c51969177036",
+"classwatercarrier_1_1WaterCarrier.html#a9b0acee300bed3db8bef8c675203b7f9",
+"namespacepathfinding.html#af58889827cdf0ba16682766d2d4049f1"
 ];
 
-const SYNCONMSG = 'click to disable panel synchronization';
-const SYNCOFFMSG = 'click to enable panel synchronization';
-const LISTOFALLMEMBERS = 'List of all members';
+var SYNCONMSG = 'click to disable panel synchronisation';
+var SYNCOFFMSG = 'click to enable panel synchronisation';
