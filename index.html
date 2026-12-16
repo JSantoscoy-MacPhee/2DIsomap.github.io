@@ -146,10 +146,12 @@
     <div class="bgcolor" id="statement">
         <div id="empty"></div>
         <div class="txtbox" id="about">
-            <div>
+            <div id="trailer" style="width: 100%; max-width: 960px;">
                 <h1>DEMO VIDEO</h1>
-                <video controls width="600">
-                    <source src="video/vid.mp4" type="video/mp4">
+                <video controls playsinline preload="metadata" width="960" height="600"
+                       style="width: 100%; height: auto;" aria-label="isomaker editor and Dip gameplay demonstration">
+                    <source src="video/isomaker.mp4" type="video/mp4">
+                    <a href="video/isomaker.mp4">Watch the isomaker demo (MP4)</a>
                 </video>
             </div>
         </div>
