@@ -31,13 +31,22 @@ var NAVTREE =
       [ "Windows", "md__r_e_a_d_m_e.html#autotoc_md3", null ],
       [ "macOS", "md__r_e_a_d_m_e.html#autotoc_md4", null ],
       [ "Scene data and assets", "md__r_e_a_d_m_e.html#autotoc_md5", null ]
+    ] ],
+    [ "Classes", "annotated.html", [
+      [ "Class List", "annotated.html", "annotated_dup" ],
+      [ "Class Index", "classes.html", null ],
+      [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
+      [ "Class Members", "functions.html", [
+        [ "All", "functions.html", null ],
+        [ "Functions", "functions_func.html", null ]
+      ] ]
     ] ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"index.html"
+"annotated.html"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

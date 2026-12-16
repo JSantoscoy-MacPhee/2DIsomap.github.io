@@ -1,0 +1,79 @@
+\doxysection{Editor\+Variables\+Component Class Reference}
+\hypertarget{class_editor_variables_component}{}\label{class_editor_variables_component}\index{EditorVariablesComponent@{EditorVariablesComponent}}
+Inheritance diagram for Editor\+Variables\+Component:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_editor_variables_component}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_editor_variables_component_a7f437ed201a867adc5e4dd9a22e68ec3}\label{class_editor_variables_component_a7f437ed201a867adc5e4dd9a22e68ec3} 
+T get {\bfseries T} (string name)
+\item 
+\Hypertarget{class_editor_variables_component_a2937ebee3a91d65b7fa74e8f95d1caa5}\label{class_editor_variables_component_a2937ebee3a91d65b7fa74e8f95d1caa5} 
+void add\+Variable {\bfseries T} (string name, T value)
+\item 
+\Hypertarget{class_editor_variables_component_a28c639d3dc4023b40ddad7d5e579f0ff}\label{class_editor_variables_component_a28c639d3dc4023b40ddad7d5e579f0ff} 
+override Widget {\bfseries get\+Property\+Menu\+Widget} (Explorer\+Tree tree, Box parent, Tabular\+Pane pane)
+\item 
+\Hypertarget{class_editor_variables_component_a8b71fb57521695c1480957992e0c1abc}\label{class_editor_variables_component_a8b71fb57521695c1480957992e0c1abc} 
+void {\bfseries pack\+Variable\+Row} (Tabular\+Pane pane, Grid grid, string variable\+Name, Variant variable)
+\item 
+\Hypertarget{class_editor_variables_component_a31337f69222b274b4b88c809acad56a3}\label{class_editor_variables_component_a31337f69222b274b4b88c809acad56a3} 
+void set\+Variant\+From\+String {\bfseries T} (string name, string input)
+\item 
+\Hypertarget{class_editor_variables_component_ae822453cfa6c6b5fc7abc53dc075be6b}\label{class_editor_variables_component_ae822453cfa6c6b5fc7abc53dc075be6b} 
+void {\bfseries rename\+Variant} (string from, string to)
+\item 
+\Hypertarget{class_editor_variables_component_a50749c0cefe341c7081059d8501b8c4e}\label{class_editor_variables_component_a50749c0cefe341c7081059d8501b8c4e} 
+Combo\+Box\+Text {\bfseries get\+Dropdown} (Tabular\+Pane pane, string variable\+Name, string initial\+Type)
+\item 
+\Hypertarget{class_editor_variables_component_adebf82ab6432d8ad178e9233127bfa14}\label{class_editor_variables_component_adebf82ab6432d8ad178e9233127bfa14} 
+override void {\bfseries serialize} (\doxymbox{\hyperlink{classconfigs_1_1config_1_1_config}{Config}} config, string component\+Path)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{class_editor_component}{Editor\+Component}}}
+\begin{DoxyCompactItemize}
+\item 
+Widget {\bfseries get\+Property\+Menu\+Widget} (Explorer\+Tree tree, Box parent, Tabular\+Pane pane)
+\item 
+void {\bfseries serialize} (\doxymbox{\hyperlink{classconfigs_1_1config_1_1_config}{Config}} config, string component\+Path)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_editor_variables_component_a3722d06280673fdded51881c1c6b983a}\label{class_editor_variables_component_a3722d06280673fdded51881c1c6b983a} 
+Variant\+[string] {\bfseries variables}
+\item 
+string\+[string] \doxymbox{\hyperlink{class_editor_variables_component_a8c47bb5f5b5e0574ebab7b2c88f589a5}{valid\+Types}}
+\item 
+\Hypertarget{class_editor_variables_component_af4d0c58ad7fb5db72f947c07f8ee7937}\label{class_editor_variables_component_af4d0c58ad7fb5db72f947c07f8ee7937} 
+int {\bfseries next\+Row} = 1
+\end{DoxyCompactItemize}
+
+
+\label{class_editor_variables_component_doc-variable-members}
+\Hypertarget{class_editor_variables_component_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_editor_variables_component_a8c47bb5f5b5e0574ebab7b2c88f589a5}\index{EditorVariablesComponent@{EditorVariablesComponent}!validTypes@{validTypes}}
+\index{validTypes@{validTypes}!EditorVariablesComponent@{EditorVariablesComponent}}
+\doxysubsubsection{\texorpdfstring{validTypes}{validTypes}}
+{\footnotesize\ttfamily \label{class_editor_variables_component_a8c47bb5f5b5e0574ebab7b2c88f589a5} 
+string \+[string]\+ Editor\+Variables\+Component::\+valid\+Types}
+
+{\bfseries Initial value:}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ =\ [}
+\DoxyCodeLine{\ \ \ \ \textcolor{stringliteral}{"{}String"{}}:\ \ \ \textcolor{stringliteral}{"{}N/A"{}},}
+\DoxyCodeLine{\ \ \ \ \textcolor{stringliteral}{"{}Integer"{}}:\ \ \textcolor{stringliteral}{"{}1"{}},}
+\DoxyCodeLine{\ \ \ \ \textcolor{stringliteral}{"{}Boolean"{}}:\ \ \textcolor{stringliteral}{"{}true"{}},}
+\DoxyCodeLine{\ \ \ \ \textcolor{stringliteral}{"{}Double"{}}:\ \textcolor{stringliteral}{"{}1.0"{}}}
+\DoxyCodeLine{]}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file:\begin{DoxyCompactItemize}
+\item 
+source/\+editor/\+components/editor\+\_\+variables\+\_\+component.\+d\end{DoxyCompactItemize}

@@ -1,0 +1,40 @@
+\doxysection{Event\+Manager Class Reference}
+\hypertarget{class_event_manager}{}\label{class_event_manager}\index{EventManager@{EventManager}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_event_manager_a4c9bb7aa3bbebd8eee86b629cb7ac22e}\label{class_event_manager_a4c9bb7aa3bbebd8eee86b629cb7ac22e} 
+{\bfseries this} (Game\+Application g)
+\item 
+\Hypertarget{class_event_manager_a2d1335122f9136d3267524d121b198ea}\label{class_event_manager_a2d1335122f9136d3267524d121b198ea} 
+void {\bfseries delegate} (\doxymbox{\hyperlink{class_event}{Event}})\+[$\,$]\+\+[Type\+Info]\+ listeners
+\item 
+\Hypertarget{class_event_manager_a298b31605b0f44ab0b71484cc65d3c43}\label{class_event_manager_a298b31605b0f44ab0b71484cc65d3c43} 
+void {\bfseries queue} (\doxymbox{\hyperlink{class_event}{Event}} event)
+\item 
+\Hypertarget{class_event_manager_a2fdd94ad61c23d3f23f01cf8c0f9d27d}\label{class_event_manager_a2fdd94ad61c23d3f23f01cf8c0f9d27d} 
+void {\bfseries execute\+Event\+Queue} ()
+\item 
+\Hypertarget{class_event_manager_a21e8e98134e99d3db1ca8a8222fcc937}\label{class_event_manager_a21e8e98134e99d3db1ca8a8222fcc937} 
+void start\+Listening {\bfseries T} (void delegate(T) callback) if(is(T
+\item 
+\Hypertarget{class_event_manager_a14723efa885b561da835a26144a0d801}\label{class_event_manager_a14723efa885b561da835a26144a0d801} 
+void {\bfseries stop\+Listening} (void delegate(\doxymbox{\hyperlink{class_event}{Event}}) callback)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_event_manager_a3325a24e14800d0914941b1a13f2a022}\label{class_event_manager_a3325a24e14800d0914941b1a13f2a022} 
+Game\+Application {\bfseries game}
+\item 
+\Hypertarget{class_event_manager_a5699720c8f86588b0c7cd457b1e31109}\label{class_event_manager_a5699720c8f86588b0c7cd457b1e31109} 
+\doxymbox{\hyperlink{class_event}{Event}}\+[$\,$] {\bfseries event\+Queue}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The following class allows us to create events and listen to them. Other classes can listen to the queue. 
+
+The documentation for this class was generated from the following file:\begin{DoxyCompactItemize}
+\item 
+source/\+game/\+managers/event\+\_\+manager.\+d\end{DoxyCompactItemize}

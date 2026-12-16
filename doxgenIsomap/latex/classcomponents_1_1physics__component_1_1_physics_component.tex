@@ -1,0 +1,79 @@
+\doxysection{components::physics\+\_\+component::Physics\+Component Class Reference}
+\hypertarget{classcomponents_1_1physics__component_1_1_physics_component}{}\label{classcomponents_1_1physics__component_1_1_physics_component}\index{components::physics\_component::PhysicsComponent@{components::physics\_component::PhysicsComponent}}
+Inheritance diagram for components::physics\+\_\+component::Physics\+Component:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classcomponents_1_1physics__component_1_1_physics_component}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_a85d282070abda2dc364f083db8e2d317}\label{classcomponents_1_1physics__component_1_1_physics_component_a85d282070abda2dc364f083db8e2d317} 
+{\bfseries this} (\doxymbox{\hyperlink{classobjects_1_1gameobject_1_1_game_object}{Game\+Object}} o, float \+\_\+mass, bool \+\_\+has\+Gravity)
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_aadc5aef96b8dd02f2b9b6cd4ace70a5e}\label{classcomponents_1_1physics__component_1_1_physics_component_aadc5aef96b8dd02f2b9b6cd4ace70a5e} 
+void {\bfseries apply\+Force} (float x, float y)
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_a9dec091f835f077189c7e576a5e7ae2c}\label{classcomponents_1_1physics__component_1_1_physics_component_a9dec091f835f077189c7e576a5e7ae2c} 
+void {\bfseries apply\+Velocity} (float x, float y)
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_a62d52b3912cdf02c0ef3a08ec7456443}\label{classcomponents_1_1physics__component_1_1_physics_component_a62d52b3912cdf02c0ef3a08ec7456443} 
+void {\bfseries set\+XVelocity} (float x)
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_af39c3150c09a155462805539721b769c}\label{classcomponents_1_1physics__component_1_1_physics_component_af39c3150c09a155462805539721b769c} 
+void {\bfseries set\+YVelocity} (float y)
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_ab554c5a393113da6c3bcc903a7b61f73}\label{classcomponents_1_1physics__component_1_1_physics_component_ab554c5a393113da6c3bcc903a7b61f73} 
+void {\bfseries apply\+Drag} (ulong dt)
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_a100ffe3078b7a103d0ac23e99223e116}\label{classcomponents_1_1physics__component_1_1_physics_component_a100ffe3078b7a103d0ac23e99223e116} 
+void {\bfseries update\+Physics} (ulong dt)
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_abf0fdadf483124b23fe3add7f77d7dbf}\label{classcomponents_1_1physics__component_1_1_physics_component_abf0fdadf483124b23fe3add7f77d7dbf} 
+float {\bfseries min\+Abs} (float a, float b)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{classcomponents_1_1component_1_1_component}{components::\+component::\+\+Component}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries set\+Owner} (\doxymbox{\hyperlink{classobjects_1_1gameobject_1_1_game_object}{Game\+Object}} \+\_\+owner)
+\item 
+\doxymbox{\hyperlink{classobjects_1_1gameobject_1_1_game_object}{Game\+Object}} {\bfseries get\+Owner} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_a9eae4249c58ad200598c2588da05a00d}\label{classcomponents_1_1physics__component_1_1_physics_component_a9eae4249c58ad200598c2588da05a00d} 
+Transform\+Component {\bfseries transform\+Component}
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_afae52c7887db1028737c75de64a0eb72}\label{classcomponents_1_1physics__component_1_1_physics_component_afae52c7887db1028737c75de64a0eb72} 
+Vec2f {\bfseries velocity}
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_aa7acdb1693373657c461615442a3a25e}\label{classcomponents_1_1physics__component_1_1_physics_component_aa7acdb1693373657c461615442a3a25e} 
+Vec2f {\bfseries force}
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_ab6cbd8ad5fac0c528d750dc9e64ebfc6}\label{classcomponents_1_1physics__component_1_1_physics_component_ab6cbd8ad5fac0c528d750dc9e64ebfc6} 
+Vec2f {\bfseries terminal\+Velocity}
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_a52f27535635c6677f1fb19a536bcd0a5}\label{classcomponents_1_1physics__component_1_1_physics_component_a52f27535635c6677f1fb19a536bcd0a5} 
+Vec2f {\bfseries acceleration}
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_aa23247b0c83075c5cf283353184cdc14}\label{classcomponents_1_1physics__component_1_1_physics_component_aa23247b0c83075c5cf283353184cdc14} 
+float {\bfseries mass}
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_a9d48605fa4d129faf9a4b6b3b78dbf67}\label{classcomponents_1_1physics__component_1_1_physics_component_a9d48605fa4d129faf9a4b6b3b78dbf67} 
+bool {\bfseries anchored}
+\item 
+\Hypertarget{classcomponents_1_1physics__component_1_1_physics_component_acccd3ddf9e9c890817918f34cb5d4fe5}\label{classcomponents_1_1physics__component_1_1_physics_component_acccd3ddf9e9c890817918f34cb5d4fe5} 
+bool {\bfseries has\+Gravity}
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes inherited from \doxymbox{\hyperlink{classcomponents_1_1component_1_1_component}{components::\+component::\+\+Component}}}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classobjects_1_1gameobject_1_1_game_object}{Game\+Object}} {\bfseries owner}
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following file:\begin{DoxyCompactItemize}
+\item 
+source/\+game/\+components/physics\+\_\+component.\+d\end{DoxyCompactItemize}

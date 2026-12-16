@@ -1,0 +1,80 @@
+\doxysection{Editor\+Texture\+Component Class Reference}
+\hypertarget{class_editor_texture_component}{}\label{class_editor_texture_component}\index{EditorTextureComponent@{EditorTextureComponent}}
+Inheritance diagram for Editor\+Texture\+Component:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_editor_texture_component}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_editor_texture_component_a706cfda7897bc2ca557af0e9564f79dd}\label{class_editor_texture_component_a706cfda7897bc2ca557af0e9564f79dd} 
+{\bfseries this} (string \+\_\+texture\+Path)
+\item 
+\Hypertarget{class_editor_texture_component_a952bb85e26199f3db7045a06941fcd6b}\label{class_editor_texture_component_a952bb85e26199f3db7045a06941fcd6b} 
+{\bfseries this} (string \+\_\+texture\+Path, SDL\+\_\+\+FRect \+\_\+selection\+Rect)
+\item 
+\Hypertarget{class_editor_texture_component_a3ababb0794375acc930593c694719811}\label{class_editor_texture_component_a3ababb0794375acc930593c694719811} 
+{\bfseries this} (string \+\_\+texture\+Path, SDL\+\_\+\+FRect \+\_\+selection\+Rect, \doxymbox{\hyperlink{class_color_wrapper}{Color\+Wrapper}} \+\_\+color)
+\item 
+\Hypertarget{class_editor_texture_component_af2c0395c95aada45d3ccc00c492ca160}\label{class_editor_texture_component_af2c0395c95aada45d3ccc00c492ca160} 
+{\bfseries this} (string \+\_\+texture\+Path, \doxymbox{\hyperlink{class_color_wrapper}{Color\+Wrapper}} \+\_\+color)
+\item 
+\Hypertarget{class_editor_texture_component_a13b8ac41ddbf9e8bec9b6447f68b2f95}\label{class_editor_texture_component_a13b8ac41ddbf9e8bec9b6447f68b2f95} 
+void {\bfseries set\+Color} (\doxymbox{\hyperlink{class_color_wrapper}{Color\+Wrapper}} \+\_\+color)
+\item 
+\Hypertarget{class_editor_texture_component_a6951c8b79a1d222ae62309d149294a45}\label{class_editor_texture_component_a6951c8b79a1d222ae62309d149294a45} 
+void {\bfseries show\+Modal\+Dialog} (Window parent\+Window, Tabular\+Pane pane, string animation\+Name)
+\item 
+\Hypertarget{class_editor_texture_component_a445ac0e4ee15916ddb19e8c77000d961}\label{class_editor_texture_component_a445ac0e4ee15916ddb19e8c77000d961} 
+override Widget {\bfseries get\+Property\+Menu\+Widget} (Explorer\+Tree tree, Box parent, Tabular\+Pane pane)
+\item 
+\Hypertarget{class_editor_texture_component_a01e7e3239ae26227cd13eb777d533976}\label{class_editor_texture_component_a01e7e3239ae26227cd13eb777d533976} 
+override void {\bfseries serialize} (\doxymbox{\hyperlink{classconfigs_1_1config_1_1_config}{Config}} config, string component\+Path)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{class_editor_component}{Editor\+Component}}}
+\begin{DoxyCompactItemize}
+\item 
+Widget {\bfseries get\+Property\+Menu\+Widget} (Explorer\+Tree tree, Box parent, Tabular\+Pane pane)
+\item 
+void {\bfseries serialize} (\doxymbox{\hyperlink{classconfigs_1_1config_1_1_config}{Config}} config, string component\+Path)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_editor_texture_component_ade51072fe6e3afda53b4e236b4184f33}\label{class_editor_texture_component_ade51072fe6e3afda53b4e236b4184f33} 
+string {\bfseries texture\+Path}
+\item 
+\Hypertarget{class_editor_texture_component_a3d0dbd6bdc5ce7bca3a42830cf513503}\label{class_editor_texture_component_a3d0dbd6bdc5ce7bca3a42830cf513503} 
+SDL\+\_\+\+FRect {\bfseries selection\+Rect}
+\item 
+\Hypertarget{class_editor_texture_component_a8ea97b0eac8b8e51a90eb1cb0590133d}\label{class_editor_texture_component_a8ea97b0eac8b8e51a90eb1cb0590133d} 
+\doxymbox{\hyperlink{class_color_wrapper}{Color\+Wrapper}} {\bfseries color}
+\item 
+\Hypertarget{class_editor_texture_component_ac011a998d134e7b89b48daaa4dc4e191}\label{class_editor_texture_component_ac011a998d134e7b89b48daaa4dc4e191} 
+bool {\bfseries has\+Color\+Overlay} = false
+\item 
+\Hypertarget{class_editor_texture_component_afbe72f69d8127f48e70953b338ac78d8}\label{class_editor_texture_component_afbe72f69d8127f48e70953b338ac78d8} 
+bool {\bfseries has\+Selection\+Rect} = false
+\item 
+\Hypertarget{class_editor_texture_component_ae463c4133e65d5ac60083404739c6d18}\label{class_editor_texture_component_ae463c4133e65d5ac60083404739c6d18} 
+int {\bfseries z\+Index} = 0
+\item 
+\Hypertarget{class_editor_texture_component_aeba1d2714a829fcc3cb09b2fded69e5d}\label{class_editor_texture_component_aeba1d2714a829fcc3cb09b2fded69e5d} 
+bool {\bfseries animated} = false
+\item 
+\Hypertarget{class_editor_texture_component_acdf30818f6fc27f8096bbcdab0d95d84}\label{class_editor_texture_component_acdf30818f6fc27f8096bbcdab0d95d84} 
+int\+[$\,$]\+\+[string] {\bfseries m\+Frame\+Numbers}
+\item 
+\Hypertarget{class_editor_texture_component_ab2eb9f09181959cd0beb0fa4e9764d5e}\label{class_editor_texture_component_ab2eb9f09181959cd0beb0fa4e9764d5e} 
+int {\bfseries tile\+Width} = 32
+\item 
+\Hypertarget{class_editor_texture_component_a6f8b729689eb2520dedfbee46a3d32b5}\label{class_editor_texture_component_a6f8b729689eb2520dedfbee46a3d32b5} 
+int {\bfseries tile\+Height} = 32
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following file:\begin{DoxyCompactItemize}
+\item 
+source/\+editor/\+components/editor\+\_\+texture\+\_\+component.\+d\end{DoxyCompactItemize}

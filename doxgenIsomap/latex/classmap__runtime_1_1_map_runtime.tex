@@ -1,0 +1,76 @@
+\doxysection{map\+\_\+runtime::Map\+Runtime Class Reference}
+\hypertarget{classmap__runtime_1_1_map_runtime}{}\label{classmap__runtime_1_1_map_runtime}\index{map\_runtime::MapRuntime@{map\_runtime::MapRuntime}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_ab82178ac0fe1ed153a93712b27d1b2d3}\label{classmap__runtime_1_1_map_runtime_ab82178ac0fe1ed153a93712b27d1b2d3} 
+{\bfseries this} (SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*}renderer, \doxymbox{\hyperlink{class_resource_manager}{Resource\+Manager}} resources, string path)
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a01f76b4337a6ce6dba2a86d8dff18f0d}\label{classmap__runtime_1_1_map_runtime_a01f76b4337a6ce6dba2a86d8dff18f0d} 
+void {\bfseries handle\+Event} (SDL\+\_\+\+Event event)
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a98c119c028eccbceaef6d43d1c997f3c}\label{classmap__runtime_1_1_map_runtime_a98c119c028eccbceaef6d43d1c997f3c} 
+bool {\bfseries Is\+Walkable} (int col, int row)
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_afb8b1c79a795e952110e909017da315a}\label{classmap__runtime_1_1_map_runtime_afb8b1c79a795e952110e909017da315a} 
+SDL\+\_\+\+FPoint {\bfseries cell\+Center} (float col, float row, int layer=0)
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_ab0b17b4c1960e9f4a83d6e1cef3f6944}\label{classmap__runtime_1_1_map_runtime_ab0b17b4c1960e9f4a83d6e1cef3f6944} 
+\doxymbox{\hyperlink{structmap__runtime_1_1_view_item}{View\+Item}}\+[$\,$] {\bfseries Build\+View\+Draw\+List} ()
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a20decc0fb531eaf34c0de625574a4d97}\label{classmap__runtime_1_1_map_runtime_a20decc0fb531eaf34c0de625574a4d97} 
+bool {\bfseries Block\+Contains\+Point} (\doxymbox{\hyperlink{structmap__runtime_1_1_view_item}{View\+Item}} item, float mouseX, float mouseY)
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a0e9e813db932532e74fc7dc041971add}\label{classmap__runtime_1_1_map_runtime_a0e9e813db932532e74fc7dc041971add} 
+int {\bfseries Pick\+Cell} (float mouseX, float mouseY)
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_ab7402e15bc75d0142f616e7ec9c9fcfd}\label{classmap__runtime_1_1_map_runtime_ab7402e15bc75d0142f616e7ec9c9fcfd} 
+int {\bfseries Select\+Cell} (float mouseX, float mouseY)
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a08335ccfcc4c1b667647f5361761118f}\label{classmap__runtime_1_1_map_runtime_a08335ccfcc4c1b667647f5361761118f} 
+void {\bfseries Draw\+View\+Tile} (\doxymbox{\hyperlink{structmap__runtime_1_1_view_item}{View\+Item}} item)
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a133f813e323cf2a178db8adf13d74e2e}\label{classmap__runtime_1_1_map_runtime_a133f813e323cf2a178db8adf13d74e2e} 
+void {\bfseries Draw\+Overlay} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_acddedc75060c9b47a4b5cf27e24f8606}\label{classmap__runtime_1_1_map_runtime_acddedc75060c9b47a4b5cf27e24f8606} 
+Loaded\+Map {\bfseries data}
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a10e4df3924c2363b08bfd9b250f7e4d7}\label{classmap__runtime_1_1_map_runtime_a10e4df3924c2363b08bfd9b250f7e4d7} 
+SDL\+\_\+\+Renderer \texorpdfstring{$\ast$}{*} {\bfseries m\+Renderer}
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a08d58919525187167854837ce25a31a6}\label{classmap__runtime_1_1_map_runtime_a08d58919525187167854837ce25a31a6} 
+\doxymbox{\hyperlink{class_resource_manager}{Resource\+Manager}} {\bfseries resource\+Manager}
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_ac5e7f96039ada610d019395a4581ee2e}\label{classmap__runtime_1_1_map_runtime_ac5e7f96039ada610d019395a4581ee2e} 
+int {\bfseries selected\+Col} = -\/1
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a768de78bc0f3185df99afc60017ea286}\label{classmap__runtime_1_1_map_runtime_a768de78bc0f3185df99afc60017ea286} 
+int {\bfseries selected\+Row} = -\/1
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a777f0e883e7a4473baffc6e757738d5e}\label{classmap__runtime_1_1_map_runtime_a777f0e883e7a4473baffc6e757738d5e} 
+float {\bfseries originX} = 260.\+0f
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_ab9590f2d1546faf6e5b06c461fe9bd62}\label{classmap__runtime_1_1_map_runtime_ab9590f2d1546faf6e5b06c461fe9bd62} 
+float {\bfseries originY} = 40.\+0f
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a2855fad5099383623663810f3fddce79}\label{classmap__runtime_1_1_map_runtime_a2855fad5099383623663810f3fddce79} 
+float {\bfseries stepX} = 55.\+5f
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_aaef1410bdaaf6eeadc80b6242c639b9f}\label{classmap__runtime_1_1_map_runtime_aaef1410bdaaf6eeadc80b6242c639b9f} 
+float {\bfseries stepY} = 32.\+0f
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_acbe0117fcc7aa0d5722b5de7b138e8ec}\label{classmap__runtime_1_1_map_runtime_acbe0117fcc7aa0d5722b5de7b138e8ec} 
+float {\bfseries height\+Step} = 64.\+0f
+\item 
+\Hypertarget{classmap__runtime_1_1_map_runtime_a98b996f6a0aceab731c3d7034258723c}\label{classmap__runtime_1_1_map_runtime_a98b996f6a0aceab731c3d7034258723c} 
+bool {\bfseries cutaway}
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following file:\begin{DoxyCompactItemize}
+\item 
+source/\+game/map\+\_\+runtime.\+d\end{DoxyCompactItemize}
