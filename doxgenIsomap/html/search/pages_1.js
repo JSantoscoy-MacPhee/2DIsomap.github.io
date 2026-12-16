@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['developer_20guide_0',['2D Isomap developer guide',['../index.html',1,'']]]
+  ['guide_0',['isomaker developer guide',['../index.html',1,'']]]
 ];

@@ -1,5 +1,3 @@
-# 2DIsomap.githubio
+# isomaker
 
-## WEBSITE
-  - The link to the 2D Isometric Project:
-[https://jsantoscoy-macphee.github.io/2DIsomap.github.io/](https://jsantoscoy-macphee.github.io/2DIsomap.github.io/)
+[Visit the isomaker project website](https://jsantoscoy-macphee.github.io/2DIsomap.github.io/)

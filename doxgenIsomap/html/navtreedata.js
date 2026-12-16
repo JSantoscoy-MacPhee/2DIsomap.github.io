@@ -24,8 +24,8 @@
 */
 var NAVTREE =
 [
-  [ "2D Isomap", "index.html", [
-    [ "2D Isomap developer guide", "index.html", "index" ],
+  [ "isomaker", "index.html", [
+    [ "isomaker developer guide", "index.html", "index" ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
